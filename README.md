@@ -1,6 +1,14 @@
-# Full-Stack Portfolio
+# Full-Stack Developer Portfolio
 
 This is a full-stack portfolio application built with React, Node.js, Express, and MongoDB.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  U[React frontend] --> A[Express API]
+  A --> D[(MongoDB)]
+```
 
 ## Quick Start
 
@@ -36,3 +44,7 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Deployment notes
+
+Configure the database connection on the backend and keep credentials out of version control. Verify both services and their API connection locally before deploying. Deployment and automated tests have not been independently verified.
